@@ -1,0 +1,109 @@
+Basics of Selenium
+
+What is Selenium?
+
+What are the different components of Selenium?
+
+Explain the difference between Selenium IDE, RC, WebDriver, and Grid.
+
+Which programming languages are supported by Selenium?
+
+What are the limitations of Selenium?
+
+Can Selenium handle desktop applications?
+
+What browsers does Selenium support?
+
+What is a WebDriver in Selenium?
+
+What are locators in Selenium?
+
+List different types of locators available in Selenium.
+
+🔹 Locators & Elements
+
+How do you find elements in Selenium?
+
+What is the difference between findElement() and findElements()?
+
+What is XPath in Selenium?
+
+Difference between absolute and relative XPath.
+
+How do you handle dynamic elements in Selenium?
+
+What is CSS Selector, and how is it different from XPath?
+
+What are the advantages of using CSS selectors over XPath?
+
+How do you handle multiple elements with the same attributes?
+
+How can you check if an element is displayed, enabled, or selected?
+
+How do you perform mouse hover or right-click actions in Selenium?
+
+🔹 Synchronization & Waits
+
+What are the different types of waits in Selenium?
+
+What is implicit wait?
+
+What is explicit wait?
+
+What is fluent wait?
+
+When would you use Thread.sleep(), and why is it not recommended?
+
+How do you handle synchronization issues in Selenium?
+
+How do you wait for an element to be clickable?
+
+What is the difference between implicit and explicit wait?
+
+🔹 Frames, Alerts, and Windows
+
+How do you handle alerts in Selenium?
+
+How do you handle multiple windows in Selenium?
+
+How do you switch to a frame in Selenium?
+
+How do you return to the main page from a frame?
+
+How do you handle file upload and download in Selenium?
+
+How do you capture screenshots in Selenium?
+
+🔹 Advanced Concepts
+
+How do you handle dropdowns in Selenium?
+
+What is the Select class used for?
+
+How do you handle drag and drop in Selenium?
+
+How can you scroll a web page using Selenium?
+
+How do you perform data-driven testing with Selenium?
+
+What is Page Object Model (POM)?
+
+What are the advantages of using POM?
+
+What is Page Factory?
+
+What is TestNG, and why is it used with Selenium?
+
+What are annotations in TestNG?
+
+What is the difference between @BeforeMethod and @BeforeClass?
+
+How do you run Selenium tests in parallel?
+
+What is Selenium Grid?
+
+How do you handle SSL certificates in Selenium?
+
+How do you integrate Selenium with CI/CD tools like Jenkins?
+
+How would you automate a login and logout scenario using Selenium?
